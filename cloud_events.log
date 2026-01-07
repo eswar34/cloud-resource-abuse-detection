@@ -1,0 +1,6 @@
+2025-05-10 userA EC2_CREATE us-east-1
+2025-05-10 userA EC2_CREATE us-east-1
+2025-05-10 userB S3_CREATE us-west-2
+2025-05-10 userC EC2_CREATE eu-central-1
+2025-05-10 userA IAM_CREATE us-east-1
+2025-05-10 userA EC2_CREATE us-east-1
